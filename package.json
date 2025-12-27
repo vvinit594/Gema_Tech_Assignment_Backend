@@ -1,0 +1,22 @@
+{
+  "name": "student-assessment-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Student Speaking Assessment Report",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "assessment",
+    "api",
+    "express",
+    "student"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.22.1"
+  }
+}
